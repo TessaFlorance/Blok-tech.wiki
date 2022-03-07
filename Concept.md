@@ -3,7 +3,7 @@
 
 De eerste les gingen wij brainstormen en een concept bedenken voor een matching app waar wij de komende weken mee aan de slag gaan. eerst heb ik verschillende onderwerpen opgeschreven waar ik een matching app bij zou kunnen bedenken. Sommige idee zijn gebaseerd op het matchen van mensen maar andere zijn op het matchen op een andere gebied, zoals een woning (welke woning past bij jou) 
 
-### Soort Matching app (ideeen) 
+**Soort Matching app (ideeen)**
 - gebaseerd op reizen 
 - Muziek smaak
 - Huisdieren 
@@ -17,39 +17,41 @@ De eerste les gingen wij brainstormen en een concept bedenken voor een matching 
 
 na het bedenken heb ik alvast wat verschillende feature bedacht waar ik eventueel wat aan heb. 
 
-### Features 
+**Feature** 
 - Inloggen 
 - Filteren 
 - Contact kunnen leggen 
 
 Ik heb uiteindelijk de idee die ik had opgedeeld in categorieën en hierbij een look en feel bedacht. 
-### Look and feel
-**Reizen**
+
+**Look and feel**
+
+_Reizen_
 
 - Avontuurlijk 
 - Speels 
-- Licht 
+- Licht
 
-**Muziek**
+_Muziek_
  
 - Zweverig/ speels 
 - Per genre veranderingen 
 
-**Huis**
+_Huis_
 
 - Serieus 
 - Geordend 
 
-**Spellen**
+_Spellen_
 
 - Speels 
 - Niet te serieus 
 
-**Sporten**
+_Sporten_
 
 - Donkere sfeer 
 
-### Definitief concept 
+**Definitief concept**
 
 **_“Vind iemand als reis buddy"_**
 
