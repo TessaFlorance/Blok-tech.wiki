@@ -1,4 +1,4 @@
-# Concept
+
 ## Ideas & concept 
 
 De eerste les gingen wij brainstormen en een concept bedenken voor een matching app waar wij de komende weken mee aan de slag gaan. eerst heb ik verschillende onderwerpen opgeschreven waar ik een matching app bij zou kunnen bedenken. Sommige idee zijn gebaseerd op het matchen van mensen maar andere zijn op het matchen op een andere gebied, zoals een woning (welke woning past bij jou) 
