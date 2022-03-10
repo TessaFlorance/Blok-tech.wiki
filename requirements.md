@@ -1,4 +1,5 @@
-Tijdens de les hebben wij verschillende requierments bedacht en opgeschreven zodat je weet waar je matching applicatie aan moet voldoen.
+# Requirement list 
+Tijdens de les hebben wij verschillende requirements bedacht en opgeschreven zodat je weet waar je matching applicatie aan moet voldoen.
 
 - De gebruiker moet kunnen inloggen / account aanmaken 
 - De gebruiker moet kunnen filteren 
