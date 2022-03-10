@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/TessaFlorance/Blok-tech/wiki/Concept#ideas--concept)
 * [Job Stories](https://github.com/TessaFlorance/Blok-tech/wiki/Concept#job-stories)
 * [Requirements](https://github.com/TessaFlorance/Blok-tech/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [Interface](https://github.com/TessaFlorance/Blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Configuration
