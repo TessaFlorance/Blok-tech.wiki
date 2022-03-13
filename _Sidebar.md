@@ -7,9 +7,9 @@
 
 ## Configuration
 * [Version Control](https://github.com/TessaFlorance/Blok-tech/wiki/Version-control#version-control)
-* [Text Editor](....)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
+* [Text Editor](https://github.com/TessaFlorance/Blok-tech/wiki/Text-editor)
+* [Command Line](.....)
+* [Coding standards](.....)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Server-side
