@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/TessaFlorance/Blok-tech/wiki/interface#design-en-styling)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
+* [Version Control](https://github.com/TessaFlorance/Blok-tech/wiki/Version-control#version-control)
 * [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
