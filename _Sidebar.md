@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/TessaFlorance/Blok-tech/wiki/Text-editor)
 * [Command Line](.....)
 * [Coding standards](.....)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
+* [Linters](....)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
