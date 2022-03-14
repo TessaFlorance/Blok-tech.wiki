@@ -21,7 +21,7 @@
 
 ## Client-side
 * [JavaScript concepts](https://github.com/TessaFlorance/Blok-tech/wiki/JavaScript-concept)
-* [Component](...)
+* [Component](https://github.com/TessaFlorance/Blok-tech/wiki/Component)
 
 ## Meta 
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
