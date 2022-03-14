@@ -10,16 +10,15 @@
 * [Text Editor](https://github.com/TessaFlorance/Blok-tech/wiki/Text-editor)
 * [Command Line](https://github.com/TessaFlorance/Blok-tech/wiki/Command-Line-Interface)
 * [Coding standards](https://github.com/TessaFlorance/Blok-tech/wiki/Coding-standards)
-* [Linters](....)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Linters](https://github.com/TessaFlorance/Blok-tech/wiki/Linters#linters)
+* [Deployment](...)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](...)
+* [Database structure](...)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](...)
+* [Component](...)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
 * [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
