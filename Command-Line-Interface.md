@@ -22,3 +22,6 @@ Deze commands gebruik je als je iets naar je git wil versturen:
 Het installeren van een package: 
 - `npm start` = Het starten van het script
 - `npm install` '..' = Installeren van een package 'naam van de package'
+
+
+[Command cheat sheet](https://www.educative.io/blog/bash-shell-command-cheat-sheet)
