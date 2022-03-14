@@ -5,7 +5,7 @@ Het gebruik van version control system kan handig zijn als je verschillende vers
 Dit zou je kunnen doen via de terminal of via de github desktop app 
 
 ### Git 
-Door het gebruik van git verstuur je bestand en haal je bestanden op. Dit doe je via je terminal, of via GitHub desktop. Hier maak ik zelf gebruik van! Ik vind het persoonlijk gemakkelijker en sneller werken en kan ik meteen de wijzigingen bekijken dit ik ga pushen. Het werkt eigenlijk hetzelfde als met de terminal alleen dan met buttons. Als je niet met git desktop wilt werken kan dat dan dus ook via de terminal. Dit werkt als volgt: 
+Door het gebruik van [git](https://git-scm.com/) verstuur je bestand en haal je bestanden op. Dit doe je via je terminal, of via GitHub desktop. Hier maak ik zelf gebruik van! Ik vind het persoonlijk gemakkelijker en sneller werken en kan ik meteen de wijzigingen bekijken dit ik ga pushen. Het werkt eigenlijk hetzelfde als met de terminal alleen dan met buttons. Als je niet met git desktop wilt werken kan dat dan dus ook via de terminal. Dit werkt als volgt: 
 
 - Zorgt dat je in de juiste git folder zit. 
 - Git add . 
