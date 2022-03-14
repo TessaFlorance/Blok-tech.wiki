@@ -24,5 +24,5 @@
 * [Component](https://github.com/TessaFlorance/Blok-tech/wiki/Component)
 
 ## Meta 
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Progress](https://github.com/TessaFlorance/Blok-tech/wiki/Component)
+* [Resources](...)
