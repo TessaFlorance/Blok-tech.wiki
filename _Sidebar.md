@@ -16,7 +16,7 @@
 
 ## Server-side
 * [Templating engine](https://github.com/TessaFlorance/Blok-tech/wiki/Templating-engine)
-* [Database structure](...)
+* [Database structure](https://github.com/TessaFlorance/Blok-tech/wiki/Database-structure)
 * [Mongodb, packages](..)
 
 ## Client-side
