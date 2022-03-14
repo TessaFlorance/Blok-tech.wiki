@@ -51,9 +51,3 @@ _Sporten_
 
 - Donkere sfeer 
 
-## Definitief concept
-
-**_“Vind iemand als reis buddy"_**
-
-ik ga een app ontwikkelen waar in je met personen wordt gematch op hobby's, bestemming en duur. Het doel van de app is een buddy vinden die met jou samen op reis wilt gaan en gaan backpacken. je krijgt een lijst met alleen maar mensen die dezelfde interesses hebben en deze kan je liken, als jullie elkaar bijde hebben geliked kan je een gesprek beginnen. 
-
