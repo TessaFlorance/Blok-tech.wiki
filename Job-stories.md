@@ -1,4 +1,4 @@
-# Jobstories
+# Job stories
 
 **“When… I want to….. so I can …."**
 
