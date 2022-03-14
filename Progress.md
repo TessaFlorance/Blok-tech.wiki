@@ -1,0 +1,5 @@
+# Progress
+
+Ik vind dat ik veel stappen al heb gezet in dit blok. Ik begon namelijk met 0 ervaring, mijn ervaring bestond alleen uit de   vakken die we op school hebben gehad. In het begin had ik het er erg moeilijk mee. Ik kon niet zo goed mijn draai vinden en vond het vervelend om steeds alles te vragen als ik er niet uitkwam. Hierdoor had ik wat achterstand opgelopen en was ik bang dat ik het niet meer zal halen. Tot dat we in de medialougne gingen zitten en de docent erbij kwam (Sonja), je kon vragen stellen als je achterliep. Door die dag heb ik weer  beetje hoop en motivatie gekregen dat het wel goed komt en begon ik het eindelijk een beetje te begrijpen en te snappen wat er van mij verwacht werd en wat ik nou eigenlijk precies doe. 
+
+Ik vind het coderen en googlen nog steeds moeilijk. Maar merk wel dat het steeds beter gaat en meer fouten durft te maken, uiteindelijk komt het wel goed. Ook begin ik eindelijk een beetje errors te kunnen lezen en soms ook zelf op te kunnen lossen. In het begin van dit blok was mij dat nooit gelukt. 
