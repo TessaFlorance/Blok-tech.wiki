@@ -11,7 +11,7 @@
 * [Command Line](https://github.com/TessaFlorance/Blok-tech/wiki/Command-Line-Interface)
 * [Coding standards](https://github.com/TessaFlorance/Blok-tech/wiki/Coding-standards)
 * [Linters](https://github.com/TessaFlorance/Blok-tech/wiki/Linters#linters)
-* [Formatters](https://github.com/TessaFlorance/Blok-tech/wiki/Linters#linters)
+* [Formatters](...)
 * [Deployment](...)
 ## Server-side
 * [Templating engine](...)
