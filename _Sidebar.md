@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/TessaFlorance/Blok-tech/wiki/Concept#ideas--concept)
-* [Definitief concept](...)
+* [Definitief concept](https://github.com/TessaFlorance/Blok-tech/wiki/Definitief-concept)
 * [Job Stories](https://github.com/TessaFlorance/Blok-tech/wiki/Job-stories)
 * [Requirements](https://github.com/TessaFlorance/Blok-tech/wiki/requirements)
 * [Interface](https://github.com/TessaFlorance/Blok-tech/wiki/interface)
