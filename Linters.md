@@ -7,7 +7,7 @@ Zelf wilde ik gaan werken met eslint. Op deze manier heb ik het geprobeerd te in
 <img width="683" alt="Schermafbeelding 2022-03-14 om 16 23 32" src="https://user-images.githubusercontent.com/94309218/158204491-0e7455aa-489e-4f63-bc01-28a9a4626387.png">
 
 
-Ook heb ik gekeken naar een linter voor css deze heet stylint. Je kan er css bestand mee schrijven zonder errors 
+Ook heb ik gekeken naar een linter voor css deze heet [stylelint](https://stylelint.io). Je kan er css bestand mee schrijven zonder errors 
 en enforce conventions denk hierbij aan hoe consequent je selector namen en costum properties. Deze linter heb ik al volg geprobeerd te installeren. 
 
 Installer styline via de terminal: 
