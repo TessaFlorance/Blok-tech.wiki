@@ -25,7 +25,15 @@ Zie hier mijn wireframes
 <img width="169" alt="Schermafbeelding 2022-03-03 om 20 25 43" src="https://user-images.githubusercontent.com/94309218/156637990-f19a9b72-a2d5-43fe-a5a2-e3523f7fb1bc.png">
 
 
-Uiteindelijk heb ik ervoor gekozen om deze schermen toch nog iets aan te passen en besloten een carrousel te maken met profielen, zodat je maar 1 profiel steeds in beeld hebt er daardoor heen wilt kunnen scrollen. 
+
+Uiteindelijk heb ik ervoor gekozen om deze schermen toch nog iets aan te passen en besloten een carrousel te maken met profielen, zodat je maar 1 profiel steeds in beeld hebt er daardoor heen wilt kunnen scrollen. Dit omdat dan alle aandacht naar dat profiel kan gaan en ik een leuke API heb gevonden waar ik ook gebruik van wil maken als extra en ik dat wilde doen met een carrousel. Lees hier wat meer over de [API](https://github.com/TessaFlorance/Blok-tech/wiki/Component) 
+
+<img width="172" alt="Schermafbeelding 2022-03-03 om 20 24 33" src="https://user-images.githubusercontent.com/94309218/156637784-d5bf16c5-4216-461c-9907-7c73c7e4c74f.png">
+
+<img width="167" alt="Schermafbeelding 2022-03-03 om 20 25 26" src="https://user-images.githubusercontent.com/94309218/156637946-bcf73d83-a601-4a76-b7a5-807f4a841034.png">
+
+<img width="171" alt="Schermafbeelding 2022-03-14 om 23 43 35" src="https://user-images.githubusercontent.com/94309218/158272901-f8e3d671-0898-4eb5-9ed8-23e650fd4c1c.png">
+
 
 
 
