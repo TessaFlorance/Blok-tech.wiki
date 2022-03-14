@@ -24,3 +24,6 @@ Als je alle stappen hebt voldaan krijg je een overzicht van wat waar fout is geg
 
 <img width="938" alt="Schermafbeelding 2022-03-14 om 19 55 43" src="https://user-images.githubusercontent.com/94309218/158241668-f7ad3374-8726-4204-ab45-3c4f313e4135.png">
 
+Ik heb een grafiek gevonden waar in je kan zien hoe populair de 2 gekozen linters van mij zijn. Er is duidelijk te zien dat eslint toch echt meer wordt gebruikt dan stylint. Eslint heeft in januari wel een dipje gehad maar is nu weer een beetje aan het stijgen. 
+
+<img width="1064" alt="Schermafbeelding 2022-03-14 om 20 18 07" src="https://user-images.githubusercontent.com/94309218/158245632-1ebb046a-a4d6-444b-8e01-48251dd356b8.png">
