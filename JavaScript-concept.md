@@ -1,1 +1,1 @@
-hier ben ik nog niet mee begonnen
+hier ben ik nog niet mee begonnen. deze week ga ik mij hier op focussen samen met mijn api en progressive enhancement
