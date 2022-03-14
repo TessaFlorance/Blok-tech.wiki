@@ -51,7 +51,7 @@ _Sporten_
 
 - Donkere sfeer 
 
-**Definitief concept**
+## Definitief concept
 
 **_“Vind iemand als reis buddy"_**
 
