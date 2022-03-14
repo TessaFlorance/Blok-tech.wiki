@@ -15,16 +15,22 @@ De eerste les gingen wij brainstormen en een concept bedenken voor een matching 
 - Geschrikte auto vinden  
 
 
-na het bedenken heb ik alvast wat verschillende feature bedacht waar ik eventueel wat aan heb. 
 
 **Feature** 
-- Inloggen 
+
+Na het bedenken heb ik alvast wat verschillende feature bedacht waar ik eventueel wat aan heb. 
+
+- Inloggen / registeren 
 - Filteren 
 - Contact kunnen leggen 
 
-Ik heb uiteindelijk de idee die ik had opgedeeld in categorieën en hierbij een look en feel bedacht. 
+Ik heb er uiteindelijk voorgekozen dat je een profiel kan aanmaken, registeren dus.  
+
+
 
 **Look and feel**
+
+Ik heb uiteindelijk de idee die ik had opgedeeld in categorieën en hierbij een look en feel bedacht. 
 
 _Reizen_
 
