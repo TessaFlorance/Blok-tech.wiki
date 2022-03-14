@@ -23,5 +23,8 @@ Ik zei eerder dat ik gebruik maak van mongodb, oftwel MongoDB Compass. Dit is de
 - Creeër een dbUser en voeg jouw ip adres toe
 -installeer compass en connect met jouw database
 
-In mijn database heb ik een collectie aangemaakt genaamd 'profielen' waarin ik een aantal profielen heb staan, Elke keer als iemand een account aanmaakt en dus registeerd komen deze ook in de database te staan bij de collectie profielen. Op basis van je ingevulde gegevens (duur, bestemming en hobby's) krijg je profielen te zien die dit overeen hebben.
+In mijn database heb ik een collectie aangemaakt genaamd 'profielen' waarin ik een aantal profielen heb staan, Elke keer als iemand een account aanmaakt en dus registeerd komen deze ook in de database te staan bij de collectie profielen. Op basis van je ingevulde gegevens (duur, bestemming en hobby's) krijg je profielen te zien die dit overeen hebben. In een collectie kan je een .json bestand toevoegen wat ik heb gedaan en deze code zag er als volgt uit. 
+
+<img width="550" alt="Schermafbeelding 2022-03-14 om 23 03 55" src="https://user-images.githubusercontent.com/94309218/158268819-6b920fee-9b2a-46b1-8701-a743ce44af00.png">
+
 
