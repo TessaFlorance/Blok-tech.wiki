@@ -1,4 +1,4 @@
-## Design en styling 
+#  Design en styling 
 
 Bij het bedenken van verschillende concepten heb ik ook meteen bedacht over de look en feel van mijn app. Ik wil dat mijn app een avontuurlijke, speelse en lichte uitstraling heeft. 
 
