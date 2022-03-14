@@ -12,4 +12,4 @@ Tijdens de les hebben wij verschillende requirements bedacht en opgeschreven zod
 - De gebruiker moet kunnen filteren
  
 **Could have**
-- de gebruiker moet andere gebruikers kunnen opslaan en hier een lijst van kunnen zien. 
+- De gebruiker moet andere gebruikers kunnen opslaan en hier een lijst van kunnen zien. 
