@@ -12,7 +12,10 @@ Ik heb er naar gekeken om mijn kleur thema ook te veranderen, zo kon ik kiezen u
 
 Ook kon je je wil icon veranderen en product icon, deze kon je beide instellen op dezelfde manier als bij het kleur thema. 
 
-Een andere manier om je text editor te personaliseren is door het toevoegen van extensies  die jou kunnen helpen bij het sneller en makkelijker schrijven van code. Zo het ik er voor gekozen om de extensie beautify te gebruiken. Deze extensie zorgt ervoor dat je code op de juiste plek wordt genest en onnodige spaties bijvoorbeeld eruit worden haalt. Zodat je code overzichtelijk en duidelijk wordt. Deze extenties werkt als ik de short cut gebruik Command B.
+Een andere manier om je text editor te personaliseren is door het toevoegen van extensies  die jou kunnen helpen bij het sneller en makkelijker schrijven van code. Zo het ik er voor gekozen om de extensie beautify te gebruiken dit is een formatter en ga ik iets dieper op in in een andere hoofdstuk. maar in het kort deze extentie zorgt ervoor dat je code er mooi uit komt te zien. 
+
+lees hier: 
+. Deze extensie zorgt ervoor dat je code op de juiste plek wordt genest en onnodige spaties bijvoorbeeld eruit worden haalt. Zodat je code overzichtelijk en duidelijk wordt. Deze extenties werkt als ik de short cut gebruik Command B.
 
 Dit was mijn code eerst:
  
