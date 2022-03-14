@@ -26,3 +26,9 @@
 - Wilson, C. (z.d.). Bash cheat sheet: Top 25 commands and creating custom commands. Educative: Interactive Courses for Software Developers. Geraadpleegd op 15 maart 2022, van https://www.educative.io/blog/bash-shell-command-cheat-sheet 
 
 ### Afbeeldingen 
+
+- git commands. (z.d.). [Schema]. https://user-images.githubusercontent.com/94309218/158173934-6704d050-6a9e-4428-b38d-e52869628637.png 
+
+- template engine. (z.d.). [Schema]. https://mdmoin07.medium.com/building-your-own-templating-engine-in-angular-3bff8c2410c6 
+
+- mongoDB logo. (z.d.). [Illustratie]. https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ovhcloud.com%2Fnl%2Fpublic-cloud%2Fmongodb%2F&psig=AOvVaw2LsBcRLcE2W3cV0YogPqy0&ust=1647386158493000&source=images&cd=vfe&ved=2ahUKEwjWncbn3cb2AhXM0oUKHWI-AmoQjRx6BAgAEAk 
