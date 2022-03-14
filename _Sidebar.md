@@ -20,7 +20,7 @@
 * [Mongodb, packages](..)
 
 ## Client-side
-* [JavaScript concepts](...)
+* [JavaScript concepts](https://github.com/TessaFlorance/Blok-tech/wiki/JavaScript-concept)
 * [Component](...)
 
 ## Meta 
