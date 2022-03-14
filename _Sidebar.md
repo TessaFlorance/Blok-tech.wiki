@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/TessaFlorance/Blok-tech/wiki/Concept#job-stories)
 * [Requirements](https://github.com/TessaFlorance/Blok-tech/wiki/requirements)
 * [Interface](https://github.com/TessaFlorance/Blok-tech/wiki/interface)
-* [Design & Styling](https://github.com/TessaFlorance/Blok-tech/wiki/interface#design-en-styling)
+* [Design & Styling](https://github.com/TessaFlorance/Blok-tech/wiki/Design-en-styling)
 
 ## Configuration
 * [Version Control](https://github.com/TessaFlorance/Blok-tech/wiki/Version-control#version-control)
