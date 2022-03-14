@@ -26,4 +26,4 @@
 
 ## Meta 
 * [Progress](https://github.com/TessaFlorance/Blok-tech/wiki/Progress)
-* [Resources](...)
+* [Resources](https://github.com/TessaFlorance/Blok-tech/wiki/Resources)
