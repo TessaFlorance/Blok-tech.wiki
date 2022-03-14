@@ -1,5 +1,5 @@
 # CLI
-A Command Line Interface connects a user to a computer program or operating system. Through the CLI, users interact with a system or application by typing in text (commands). The command is typed on a specific line following a visual prompt from the computer. 
+A [Command Line Interface](https://www.comms-express.com/infozone/article/command-line-interface/#:~:text=Abbreviated%20as%20CLI%2C%20a%20Command,visual%20prompt%20from%20the%20computer) connects a user to a computer program or operating system. Through the CLI, users interact with a system or application by typing in text (commands). The command is typed on a specific line following a visual prompt from the computer. 
 
 Dit is de beschrijf die te vinden is als je googled op command line interface. Het zorgt er voor dat de gebruiker verbonden raakt met computer programma of het besturingssysteem. 
 
