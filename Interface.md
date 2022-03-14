@@ -13,7 +13,19 @@ Zie hieronder mijn schetsen
 Na het maken van mijn schetsen heb ik een lofi wireframes gemaakt, zodat ook iemand anders mijn schetsen kan begrijpen. 
 
 Zie hier mijn wireframes
-.....
+
+<img width="172" alt="Schermafbeelding 2022-03-03 om 20 24 33" src="https://user-images.githubusercontent.com/94309218/156637784-d5bf16c5-4216-461c-9907-7c73c7e4c74f.png">
+
+<img width="167" alt="Schermafbeelding 2022-03-03 om 20 25 26" src="https://user-images.githubusercontent.com/94309218/156637946-bcf73d83-a601-4a76-b7a5-807f4a841034.png">
+
+<img width="168" alt="Schermafbeelding 2022-03-03 om 20 24 53" src="https://user-images.githubusercontent.com/94309218/156637840-a48fbfcf-47e9-44e5-91e0-185d10e21b73.png">
+
+<img width="169" alt="Schermafbeelding 2022-03-03 om 20 25 13" src="https://user-images.githubusercontent.com/94309218/156637910-eeab88b7-0895-4f6f-8476-88e58cc21cfd.png">
+
+<img width="169" alt="Schermafbeelding 2022-03-03 om 20 25 43" src="https://user-images.githubusercontent.com/94309218/156637990-f19a9b72-a2d5-43fe-a5a2-e3523f7fb1bc.png">
+
+
+Uiteindelijk heb ik ervoor gekozen om deze schermen toch nog iets aan te passen en besloten een carrousel te maken met profielen, zodat je maar 1 profiel steeds in beeld hebt er daardoor heen wilt kunnen scrollen. 
 
 
 
