@@ -2,7 +2,7 @@
 
 In een database verzamel je gegevens. de database is alleen voor de maker toegankelijk via een computer. Je kan gegevens toevoegen, aanpassen of verwijderen. Een voorbeeld hiervan is een account aanmaken voor Instagram. De gegevens van je account en ook die van andere staan allemaal opgeslagen in een database. Dit klinkt eng omdat er allemaal persoonlijke gegevens staan en dat is het ook wel een beetje maar het is goed beveiligd. Niet iedereen kan er zo maar bij. 
 
-Voor mijn app heb ik natuurlijk ook een database nodig en ik heb gekozen om te werken met mongoDB. In mijn database sla ik gegevens op en haal ik ze eruit. Verzenden en ophalen. 
+Voor mijn app heb ik natuurlijk ook een database nodig en ik heb gekozen om te werken met [mongoDB](https://www.mongodb.com/). In mijn database sla ik gegevens op en haal ik ze eruit. Verzenden en ophalen. 
 
 ### Verzenden
 Iemand maakt een profiel aan en deze komt in de database te staan. 
