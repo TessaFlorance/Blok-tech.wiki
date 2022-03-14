@@ -8,7 +8,7 @@
 ## Configuration
 * [Version Control](https://github.com/TessaFlorance/Blok-tech/wiki/Version-control#version-control)
 * [Text Editor](https://github.com/TessaFlorance/Blok-tech/wiki/Text-editor)
-* [Command Line](.....)
+* [Command Line](https://github.com/TessaFlorance/Blok-tech/wiki/Command-Line-Interface)
 * [Coding standards](.....)
 * [Linters](....)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
