@@ -4,9 +4,10 @@ Code moet voor iedereen leesbaar zijn. Code van iemand anders ziet er vrijwel al
 
 Een richtlijn die gebruikt wordt om nette code te schrijven Clean code.
 
-1. **Remove dead code** : zorg er voor dat je onnodige code verwijderd. 
+1. **Remove dead code** : zorg er voor dat je onnodige code verwijderd. DRY, Don't Repeat Yourself
 
 2. **Comments** : Het schrijven van comments kan handig zijn, zie het als een soort van spiekbriefje. 
-Ik ben heel goed in comments schrijven, en schrijf soms dan ook onnodige info op. Ik ben dus door mijn code gegaan en heb de comments een beetje aangepast. We weten bijvoorbeeld wat arrays zijn, en form is een vage en onnodige comment:
 
+3. **KISS** : Keep it simple. Denk de hele tijd na, kan dit stukje code niet nog simpeler en makkelijker.
 
+4. **Logische variable** : Denk na over hoe je de variable noemt. geef het een logische naam zodat jij en de gene die de code schrijft weet waar die variable voor is. 
