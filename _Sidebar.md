@@ -12,7 +12,7 @@
 * [Coding standards](https://github.com/TessaFlorance/Blok-tech/wiki/Coding-standards)
 * [Linters](https://github.com/TessaFlorance/Blok-tech/wiki/Linters#linters)
 * [Formatters](https://github.com/TessaFlorance/Blok-tech/wiki/Formatters)
-* [Deployment](...)
+* [Deployment](https://github.com/TessaFlorance/Blok-tech/wiki/Deployment)
 ## Server-side
 * [Templating engine](...)
 * [Database structure](...)
