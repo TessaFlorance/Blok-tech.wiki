@@ -6,7 +6,7 @@ Met deployment kan je aanpassingen en updates van de ene omgeving naar de andere
 
 Je zorgt ervoor dat iedereen bij je site terecht kan. Eerst hebben wij alleen maar gewerkt met localhoost:3000 maar dan kan alleen degene die alle bestanden op zijn laptop heeft staan de site openen. Nu is het de bedoeling dat je ervoor zorgt dat iedereen erbij kan en dat doe je doormiddel van een IP adres. 
 
-Ik ga werken met Heroku maar ga ook kijken naar digitalocean. Deze 2 werden aangeraden door de docent, met een ligte voorkeur naar Heroku. op deze 2 sites kan je een website hosten. 
+Ik ga werken met [Heroku](https://www.heroku.com/about) maar ga ook kijken naar [DigitalOcean](https://www.digitalocean.com/). Deze 2 werden aangeraden door de docent, met een ligte voorkeur naar Heroku. op deze 2 sites kan je een website hosten. 
 
 **Heroku**
 | Voordelen                 | Nadelen                      |
