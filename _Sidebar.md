@@ -13,6 +13,7 @@
 * [Linters](https://github.com/TessaFlorance/Blok-tech/wiki/Linters#linters)
 * [Formatters](https://github.com/TessaFlorance/Blok-tech/wiki/Formatters)
 * [Deployment](https://github.com/TessaFlorance/Blok-tech/wiki/Deployment)
+
 ## Server-side
 * [Templating engine](...)
 * [Database structure](...)
