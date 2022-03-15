@@ -6,7 +6,11 @@ Voordat ik begon met het coderen van mijn concept en applicatie ben ik eerst sch
 Zelf vind ik het altijd fijn om een paar groffe schetsen te maken in mijn notitie boekje (die waarschijnlijk alleen ik begrijp) en deze dan uiteindelijk beter uit te werken. 
 
 Zie hieronder mijn schetsen
-.....
+
+![image0](https://user-images.githubusercontent.com/94309218/158363870-d1559a27-c046-44dc-abd8-904ed858f6e3.png)
+![image1](https://user-images.githubusercontent.com/94309218/158363940-9a39a641-dffd-48c7-b1f9-8de948c919dd.jpeg)
+![image2](https://user-images.githubusercontent.com/94309218/158363950-0141148b-d0ac-4ba0-a7e2-c9b3fe485eb3.jpeg)
+
 
 
 ## Wireframes
