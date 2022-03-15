@@ -24,7 +24,7 @@ Na het bedenken heb ik alvast wat verschillende feature bedacht waar ik eventuee
 - Filteren 
 - Contact kunnen leggen 
 
-Ik heb er uiteindelijk voorgekozen dat je een profiel kan aanmaken, registeren dus.  
+Ik heb er uiteindelijk voorgekozen dat je een profiel kan aanmaken, registeren dus en als je een account hebt aangemaakt je alleen mensen in beeld krijgt die dezelfde interesses hebben als die jij hebt aangegeven 
 
 
 
