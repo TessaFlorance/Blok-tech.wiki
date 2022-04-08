@@ -119,14 +119,12 @@ const size = profile[0].clientWidth;
 carouselSlide.style.transform = 'translateX' + (-size * counter) + 'px)';
 
 nextBtn.addEventListener('click', ()=>{
- carouselSlide.style.transition = "transform 0.4s ease-in-out"; 
  counter++; 
  carouselSlide.style.transform= 'translatex(' + (-size * counter) +'px)';
 
 });
 
-prevBtn.addEventListener('click', ()=>{
-    carouselSlide.style.transition = "transform 0.4s ease-in-out"; 
+prevBtn.addEventListener('click', ()=>{ 
     counter--; 
     carouselSlide.style.transform= 'translatex(' + (-size * counter) +'px)';
     // carouselSlide.style.transform= 'translatex(' + (-sizeP * counter) +'px)';
@@ -140,6 +138,9 @@ Met deze code hier onder heb ik er voor gezorgt dat je ook nog door de carousel 
 .caroussel{
     overflow: scroll;   
 }`
+
+En  `transition: ease-in-out .7s;` deze code gebruik ik om er voor te zorgen dat je smooth over gaat naar het andere profiel. 
+
 
 Zo ziet de code van de carousel eruit  met javascript:
 
