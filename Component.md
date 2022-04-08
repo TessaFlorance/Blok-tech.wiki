@@ -6,6 +6,8 @@ Ik was druk het na denken wat ik zou willen als progressive enhancement, maar wa
 
 Nu zit ik te denken aan een weather API die het weer op de locatie laat zien, maar ik weet niet zo goed hoe ik dat ga aanpakken als de javascript uit staat. 
 
+Uiteindleijk heb ik 1 API uit kunnen werken en 2 progressive enhancements. beide onderdelen werken ook zonder javascript. 
+
 
 ## API 
 Ik mijn app maak ik gebruik van dropdown menu met een lijstje van landen waar je heen kan gaan als backpacker. nou heb ik zelf een dropdown menu gemaakt maar zijn er mega veel landen waar je heen kan gaan dus wilde ik hiervoor een api zoeken. deze heb ik geven namelijk een county api die data ophaalt van het internet en een lijst met alle landen in de wereld laat zien. deze lijst wilde ik in mijn dropdown menu plaatsen. 
