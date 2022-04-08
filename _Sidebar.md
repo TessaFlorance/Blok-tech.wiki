@@ -21,7 +21,7 @@
 * [Packages](https://github.com/TessaFlorance/Blok-tech/wiki/Packages)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/TessaFlorance/Blok-tech/wiki/JavaScript-concept)
+* [JavaScript concepts](https://github.com/TessaFlorance/Blok-tech/wiki/JavaScript-concepts)
 * [Component](https://github.com/TessaFlorance/Blok-tech/wiki/Component)
 
 ## Meta 
