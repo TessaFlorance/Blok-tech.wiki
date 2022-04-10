@@ -33,7 +33,6 @@ funtion FuntionName() {
 Hoe wij het nu moeten doen:
 ````
 () => contents;
-of bij wanneer er wat complexere code in staat
 (x) => {
     const y = x*x;
 }
