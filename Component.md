@@ -164,11 +164,18 @@ hier voor heb ik een hele kleine aanpassing gedaan aan mijn html, css en de java
 
 **Css**
 
-<img width="248" alt="Schermafbeelding 2022-04-10 om 15 13 27" src="https://user-images.githubusercontent.com/94309218/162619901-2a869d6e-e381-49a7-b6f3-ba9d4662f53a.png">
+<img width="144" alt="Schermafbeelding 2022-04-10 om 20 47 37" src="https://user-images.githubusercontent.com/94309218/162634889-eee10137-6ffd-4deb-a2d2-59b916debedb.png">
 
 
 **Javascript**
 
 <img width="263" alt="Schermafbeelding 2022-04-10 om 15 12 37" src="https://user-images.githubusercontent.com/94309218/162619988-c31d13d5-58b0-428b-84a0-b0fbd6d04f7c.png">
 
+zo zien de knoppen eruit met het gebruik van javascript:
+ 
+<img width="320" alt="Schermafbeelding 2022-04-10 om 20 46 19" src="https://user-images.githubusercontent.com/94309218/162634860-fddadad8-aad4-45b2-b1fd-59355ed912dd.png">
+
+
+zo zien de knoppen eruit als er geen javascript gebruikt kan worden: 
+<img width="320" alt="Schermafbeelding 2022-04-10 om 20 45 50" src="https://user-images.githubusercontent.com/94309218/162634874-4ceab67d-6bc3-4fd6-9a66-69bf18442c7d.png">
 
