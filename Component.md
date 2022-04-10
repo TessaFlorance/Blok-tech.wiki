@@ -131,7 +131,6 @@ prevBtn.addEventListener('click', ()=>{
    });
 ````
 
-
 Met deze code hier onder heb ik er voor gezorgt dat je ook nog door de carousel heen kan swipen en niet afhankelijk bent van de buttons 
 
 `
@@ -152,4 +151,24 @@ Zo ziet de code van de carousel eruit  als er geen javascript is:
 De buttons blijven in beeld alleen doen het niet, je kan nu door de profilen heel scrollen/swipen. 
 
 <img width="316" alt="Schermafbeelding 2022-04-09 om 00 47 12" src="https://user-images.githubusercontent.com/94309218/162543683-777255f1-19c0-4e8e-be92-45792e378c68.png">
+
+### Buttons
+Ik heb ervoor gekozen om ook de buttons aan te passen als de javascript is uitgeschakeld. de buttons worden disabled. Ze werken niet alleen meer maar ze komen er ook anders uit te zien, waardoor de gebruiker weet dat de knoppen niet meer doen en dus zou moeten swipen/scrollen door de profielen heen.  
+
+hier voor heb ik een hele kleine aanpassing gedaan aan mijn html, css en de javascript 
+
+**html**
+
+<img width="346" alt="Schermafbeelding 2022-04-10 om 15 12 27" src="https://user-images.githubusercontent.com/94309218/162619873-1050bb86-27bc-4b1c-b2f9-b7b629437add.png">
+
+
+**Css**
+
+<img width="248" alt="Schermafbeelding 2022-04-10 om 15 13 27" src="https://user-images.githubusercontent.com/94309218/162619901-2a869d6e-e381-49a7-b6f3-ba9d4662f53a.png">
+
+
+**Javascript**
+
+<img width="263" alt="Schermafbeelding 2022-04-10 om 15 12 37" src="https://user-images.githubusercontent.com/94309218/162619988-c31d13d5-58b0-428b-84a0-b0fbd6d04f7c.png">
+
 
